@@ -1,3 +1,7 @@
+## 1.2.1.5
+
+Updated itzg/docker-minecraft-bedrock-server to 2026.12.0
+
 ## 1.2.1.4
 
 Migrate to GitHub Container Registry

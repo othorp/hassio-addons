@@ -8,9 +8,11 @@ arch:
   - amd64
   - aarch64
 ports:
+  19132/tcp: 19132
   19132/udp: 19132
 ports_description:
-  19132/udp: Minecraft Server Port
+  19132/tcp: Minecraft Server Port
+  19132/udp: Minecraft Gameplay Port
 options:
   VERSION: LATEST
   SERVER_NAME: HAMC Server
@@ -81,3 +83,4 @@ map:
   - addon_config:rw
 environment:
   EULA: "TRUE"
+  SERVER_UDP_PORTS: "19132"

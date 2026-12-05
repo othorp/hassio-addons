@@ -1,3 +1,7 @@
+## 1.2.1.6
+
+Enable NetherNet
+
 ## 1.2.1.5
 
 Updated itzg/docker-minecraft-bedrock-server to 2026.12.0

@@ -83,4 +83,4 @@ map:
   - addon_config:rw
 environment:
   EULA: "TRUE"
-  SERVER_UDP_PORTS: "19132"
+  SERVER_UDP_PORTS: "<public_ipv4>:19132:19132"

@@ -1,3 +1,7 @@
+## 1.2.1.8
+
+Add IPv4 hint for ICE connection
+
 ## 1.2.1.6
 
 Enable NetherNet

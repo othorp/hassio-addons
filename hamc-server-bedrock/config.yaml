@@ -1,6 +1,6 @@
 name: HAMC Server Bedrock - Dev
 description: Host a Bedrock Minecraft server on Home Assistant
-version: 1.2.1.7
+version: 1.2.1.6
 slug: hamc-bedrock
 image: ghcr.io/othorp/{arch}-hamc-bedrock
 init: false
@@ -10,11 +10,9 @@ arch:
 ports:
   19132/tcp: 19132
   19132/udp: 19132
-  7551/udp: 7551
 ports_description:
   19132/tcp: Minecraft Server Port
   19132/udp: Minecraft Gameplay Port
-  7551/udp: Minecraft LAN Discovery
 options:
   VERSION: LATEST
   SERVER_NAME: HAMC Server
@@ -85,4 +83,4 @@ map:
   - addon_config:rw
 environment:
   EULA: "TRUE"
-  SERVER_UDP_PORTS: 19132
+  SERVER_UDP_PORTS: "19132"

@@ -1,7 +1,3 @@
-## 1.2.1.7
-
-Fix LAN discovery
-
 ## 1.2.1.6
 
 Enable NetherNet

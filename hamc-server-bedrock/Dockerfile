@@ -2,9 +2,8 @@
 # 1 Build Image #
 #################
 
-ARG BUILD_FROM
 ARG BUILD_VERSION
-FROM ${BUILD_FROM}
+FROM itzg/minecraft-bedrock-server:2026.12.0
 
 ##################
 # 2 Modify Image #

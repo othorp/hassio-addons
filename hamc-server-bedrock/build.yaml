@@ -1,7 +1,0 @@
-{
-  "build_from":
-    {
-      "amd64": "itzg/minecraft-bedrock-server:2026.12.0",
-      "aarch64": "itzg/minecraft-bedrock-server:2026.12.0",
-    },
-}
